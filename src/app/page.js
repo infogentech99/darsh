@@ -50,7 +50,7 @@ export default function Home() {
     };
   }, [started]);
 
-  return (
+  return ( 
     <>
       <button
         onClick={() => {
