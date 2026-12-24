@@ -56,7 +56,8 @@ export default function CoupleMessage() {
           ))}
         </Swiper>
       </div>
-
+<p className="eb-garamond text-[#AF630E] text-[16px] md:text-xl lg:text-3xl mt-4 text-center md:w-400 px-4">
+      -  Swipe To Flip - </p>
       <div className="flex flex-col justify-center items-center mb-10 md:mb-10 mt-20">
         <h2 className="eb-garamond md:mt-10 lg:mt-20 text-2xl md:text-3xl lg:text-[60px] text-[#AF630E] text-center font-semibold">
           With <br/>Heartfelt Gratitude
