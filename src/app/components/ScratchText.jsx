@@ -32,12 +32,12 @@ export default function ScratchText({ onReveal }) {
 
       const gradient = ctx.createLinearGradient(0, 0, width, height);
 
-      gradient.addColorStop(0, "#B35800");
-      gradient.addColorStop(0.15, "#B35800");
-      gradient.addColorStop(0.35, "#B35800");
-      gradient.addColorStop(0.55, "#B35800");
-      gradient.addColorStop(0.75, "#B35800");
-      gradient.addColorStop(1, "#B35800");
+      gradient.addColorStop(0, "#EFAF24");
+      gradient.addColorStop(0.15, "#EFAF24");
+      gradient.addColorStop(0.35, "#EFAF24");
+      gradient.addColorStop(0.55, "#EFAF24");
+      gradient.addColorStop(0.75, "#EFAF24");
+      gradient.addColorStop(1, "#EFAF24");
 
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, width, height);
@@ -173,15 +173,15 @@ export default function ScratchText({ onReveal }) {
         ticks: 250,
         origin: { x: 0.5, y: 0.5 },
         colors: [
-          "#B35800",
-          "#B35800",
-          "#B35800",
-          "#B35800",
-          "#B35800",
-          "#B35800",
-          "#B35800",
-          "#B35800",
-          "#B35800",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+           "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
         ],
       });
 
@@ -290,26 +290,26 @@ export default function ScratchText({ onReveal }) {
 
   return (
     <div
-      className="relative inline-block overflow-hidden rounded-md select-none mt-12"
+      className="relative inline-block overflow-hidden rounded-full select-none mt-3"
       style={{
-        width: "320px",
-        height: "70px",
+        width: "240px",
+        height: "45px",
       }}
     >
       {/* Hidden Text */}
       <div
-        className="absolute inset-0 flex items-center justify-center border bg-white rounded-[12px]"
+        className="absolute inset-0 flex items-center justify-center border bg-white rounded-full"
         style={{
-          color: "#B35800",
+          color: "#AF630E",
           fontFamily: "EB Garamond, serif",
           fontWeight: 600,
-          fontSize: "30px",
+          fontSize: "20px",
           letterSpacing: ".5px",
           textShadow: "0 1px 6px rgba(255,215,0,.35)",
         }}
       >
-        29<sup className="text-[16px] mr-2">th </sup>
-        November 2026
+        27<sup className="text-[14px] mr-2">th </sup>
+        January 2027
       </div>
 
       <canvas

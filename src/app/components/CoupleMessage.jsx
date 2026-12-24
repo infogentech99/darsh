@@ -11,18 +11,20 @@ export default function CoupleMessage() {
   const [revealed, setRevealed] = useState(false);
 
   const carouselImages = [
-    "/assets/aryan1.jpg",
-    "/assets/aryan2.jpg",
-    "/assets/aryan3.jpg",
-    "/assets/aryan4.jpg",
-    "/assets/aryan5.jpg",
-    "/assets/aryan6.jpg",
-    "/assets/aryan7.jpg",
+    "/assets/image_d.jpg",
+    "/assets/image_d2.jpg",
+    "/assets/image_d3.jpg",
+    "/assets/image_d4.jpg",
+    "/assets/image_d5.jpg",
+    "/assets/image_d6.jpg",
+    
   ];
 
   return (
     <>
-      <h2 className="eb-garamond mt-20 md:mt-10 lg:mt-20 text-3xl md:text-3xl lg:text-[60px] text-[#AF630E] text-center">
+    <section className="w-full bg-[url('/assets/countdown_bg.webp')] bg-cover bg-center py-8">
+
+        <h2 className="eb-garamond mt-20 md:mt-10 lg:mt-20 text-3xl md:text-3xl lg:text-[60px] text-[#AF630E] text-center">
         Our Little Star
       </h2>
       <div className="flex flex-col items-center">
@@ -56,20 +58,34 @@ export default function CoupleMessage() {
       </div>
 
       <div className="flex flex-col justify-center items-center mb-10 md:mb-10 mt-20">
-        <h2 className="eb-garamond md:mt-10 lg:mt-20 text-3xl md:text-3xl lg:text-[60px] text-[#AF630E] text-center">
-          With Love From <br /> Us
+        <h2 className="eb-garamond md:mt-10 lg:mt-20 text-2xl md:text-3xl lg:text-[60px] text-[#AF630E] text-center font-semibold">
+          With <br/>Heartfelt Gratitude
         </h2>
-        <p className="eb-garamond text-[#8B4A00] text-sm md:text-xl lg:text-3xl mt-2 text-center md:w-400 px-4">
-          Thank you for being part of our Journey. Your presence makes this celebration truly meaningful, and we look forward to sharing these cherished moments with you.
-        </p>
+        <p className="eb-garamond text-[#AF630E] text-sm md:text-xl lg:text-3xl mt-2 text-center md:w-400 px-4">
+         As our little one begins a beautiful new journey of knowledge, wisdom, and traditions,your presence has made this auspicious occasion even more special.<br/><br/>
+         
+         May the blessings of the Almighty always guide him towards a bright future filled with happiness, strength, and success. <br/><br/>
+
+         Thank you for being a cherished part of this memorable celebration!
+           </p>
 
         <img
-          src="/assets/couple_bottom.webp"
+          src="/assets/temple.webp"
           alt="Decorative element"
-          className="w-full md:mt-20 mt-10 mb-20 md:mb-30"
+          className="w-full md:mt-20 mt-10 mb-10 md:mb-20"
         />
 
-        <ScratchText onReveal={() => setRevealed(true)} />
+      <div className=" flex flex-col items-center justify-center bg-[url('/assets/scratch_bg.webp')] bg-cover bg-center bg-no-repeat h-40 w-92 pt-4 mt-8">
+        
+<p className="font-['Cormorant_Garamond'] text-[#AF630E] text-[14px] md:text-[20px] uppercase tracking-[1px] leading-none font-semibold">
+                Scratch to Reveal
+              </p>
+
+          
+            <ScratchText onReveal={() => setRevealed(true)} />
+              
+
+          </div>
 
         {revealed && (
           <div className="countdown-fade-in">
@@ -77,6 +93,7 @@ export default function CoupleMessage() {
           </div>
         )}
       </div>
+    </section>
     </>
   );
 }

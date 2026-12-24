@@ -2,9 +2,9 @@
 import Image from "next/image";
 import { useEffect, useState, useRef, useMemo } from "react";
 import Reception from "./components/Reception";
-import RoseHeroTemp from "./components/RoseHeroTemp";
+
 import CoupleMessage from "./components/CoupleMessage";
-import IntroVideo from "./components/IntroVideo";
+
 export default function Home() {
   const audioRef = useRef(null);
   const [started, setStarted] = useState(false);
@@ -60,7 +60,7 @@ export default function Home() {
       >
         {playing ? "⏸" : "▶"}
       </button>
-      <IntroVideo />
+    
       <audio
         ref={audioRef}
         src="/assets/song.mp3"
@@ -69,114 +69,151 @@ export default function Home() {
         playsInline
       />
 
-      <div className="relative w-full overflow-hidden">
-        {/* Desktop Background */}
-        <img
-          src="/assets/hero-image.webp"
-          alt="Wedding couple"
-          className="hidden md:block absolute top-0 left-0 w-full h-full object-cover object-top"
-        />
+      <div className="relative w-full overflow-hidden lg:bg-[url('/assets/hero-image.webp')] bg-[url('/assets/hero-image_mobile.webp')] bg-cover bg-top bg-no-repeat">
+        <div className="relative z-10 flex w-full flex-col items-center px-4 pb-14 text-center lg:pt-100 3xl:pt-120 md:pt-50 md:pb-20">
+          <h1 className="great-vibes-regular  text-3xl leading-tight text-[#8B4A00] md:text-6xl lg:text-[100px] mt-25 md:mt-0">
+            Yagnopavit Sanskar
+          </h1>
+          <div className="mt-85 md:mt-160 lg:mt-340 3xl:mt-380">
+            <div className="flex flex-col justify-center items-center">
+              <Image
+                src="/assets/ganesh.png"
+                alt="Decorative element"
+                width={100}
+                height={100}
+                className="w-12 h-auto md:w-18"
+              />
+            </div>
 
-        {/* Mobile Background */}
-        <img
-          src="/assets/hero-image-mobile.webp"
-          alt="Wedding couple"
-          className="block md:hidden absolute top-0 left-0 w-full h-full object-cover object-top"
-        />
-        <RoseHeroTemp />
-        {/* Main Content */}
-        <div className="relative z-10 w-full pt-12 md:pt-50 lg:pt-80 flex flex-col items-center text-center">
-          <div className="relative z-10 mt-95 md:mt-240 lg:mt-380 flex flex-col items-center w-full md:pb-20 pb-14">
-            <Image
-              src="/assets/element1.png"
-              alt="Decorative element"
-              width={100}
-              height={100}
-              className="w-10 md:w-20 h-auto"
-            />
-
-            <h2 className="font-playfair-display text-[#8B4A00] text-xs md:text-xl lg:text-2xl py-2 md:py-4">
-              श्री गणेशाय नमः
+            <h2 className="font-playfair-display py-2 text-[10px] text-[#8B4A00] md:py-4 md:text-xl lg:text-2xl font-semibold">
+              श्री गणेशाय नमः <br />
+              मंगलम् भगवान् विष्णु मंगलम् गरुणध्वजः मंगलम् पुण्डरीकाक्षः मंगलाय
+              तनोहरि
             </h2>
+            <div className="flex flex-col justify-center items-center mt-2">
+              <Image
+                src="/assets/border.png"
+                alt="Decorative element"
+                width={100}
+                height={100}
+                className="w-1/3"
+              />
+            </div>
 
-            <Image
-              src="/assets/element1.png"
-              alt="Decorative element"
-              width={100}
-              height={100}
-              className="md:w-20 w-10 h-auto rotate-180"
-            />
-
-            <h2 className="eb-garamond text-[#8B4A00] text-sm md:text-xl lg:text-3xl md:pt-8 px-4 mt-4">
-              With the blessings of Mata Rani and the love of our family, we
-              cordially invite you to join us in celebrating the.
-            </h2>
-
-            <h2 className="great-vibes-regular text-[#8B4A00] text-4xl md:text-6xl lg:text-[100px] leading-tight font-semibold mt-8">
-              Dhoti Ceremony
-            </h2>
-
-            <p className="eb-garamond text-[#8B4A00] text-2xl md:text-xl lg:text-3xl mt-2">
-              of
+            <p className="eb-garamond mt-4 max-w-4xl text-sm leading-relaxed text-[#8B4A00] md:mt-8 md:text-xl lg:text-3xl">
+              With the blessings of the Almighty, we cordially invite you and
+              your family to grace the auspicious occasion of
             </p>
 
-            <img
-              src="/assets/aryan_text.png"
-              alt="Decorative element"
-              className="w-70"
-            />
-
-            {/* <p className="jacques-francois-regular uppercase text-[#8B4A00] text-[18px] md:text-xl lg:text-2xl xl:text-3xl mt-4 md:mt-8 bg-[url('/assets/element2.png')] font-bold bg-contain bg-center bg-no-repeat h-15 md:h-14 lg:h-20 w-[200px] md:w-[350px] lg:w-[520px] flex items-center justify-center">
-              Aryan Bandi
-            </p> */}
-
-            <p className="eb-garamond text-[#8B4A00] text-sm md:text-xl lg:text-3xl mt-8 md:mt-16">
-              (Grandson of Mrs. Manjula Bandi & Mr. Narender Bandi) <br />
-              (Son of Mrs. Swetha Bandi & Mr. Naveen Bandi)
+            <div className="flex flex-col justify-center items-center">
+              <Image
+                src="/assets/text.png"
+                alt="Aryan"
+                width={500}
+                height={150}
+                className="mt-3 w-1/2"
+              />
+            </div>
+            <p className="eb-garamond mt-3 text-sm leading-relaxed text-[#8B4A00] md:text-xl lg:text-3xl">
+              Grandson of Mrs. Shobha Tiwari & Mrs.Utpala Mukherjee
+              <br />
+              (Son of Mr. Mamia & Mrs. Shubham Tiwari)
             </p>
+
+            <div className="flex flex-col justify-center items-center mt-3">
+              <Image
+                src="/assets/border.png"
+                alt="Decorative element"
+                width={100}
+                height={100}
+                className="w-1/3"
+              />
+            </div>
           </div>
         </div>
       </div>
 
       <div
-        className="relative w-full bg-no-repeat bg-top
+        className="relative bg-no-repeat 
   bg-[#FFEBDB]
   min-h-[600px]
-  py-20 md:py-28 lg:py-40
+ pt-14 w-full bg-[url('/assets/countdown_bg.webp')] bg-cover bg-center py-8
   md:bg-center
   md:min-h-[800px] lg:min-h-[1800px]
   flex flex-col"
       >
-        <h2 className="eb-garamond md:mt-10 lg:mt-20 text-3xl md:text-3xl lg:text-[60px] text-[#AF630E] text-center">
-          Ceremony Details
+        <h2 className="eb-garamond md:mt-10 lg:mt-20 text-2xl md:text-3xl lg:text-[60px] text-[#AF630E] text-center ">
+          Yagnopavit Sanskar <br />
+          Details
         </h2>
-        <div className="flex flex-col items-center">
-          <img
-            src="/assets/element6.png"
+        <div className="flex flex-col justify-center items-center my-2">
+          <Image
+            src="/assets/border2.png"
             alt="Decorative element"
-            className="w-25 md:w-50 h-auto object-contain py-2 md:py-4 lg:py-8"
+            width={100}
+            height={100}
+            className="object-cover"
           />
         </div>
-        <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] uppercase text-[#AF630E] text-center">
+        <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] uppercase text-[#AF630E] text-center ">
           DATE & TIME
         </h2>
 
-        <h2 className="eb-garamond mt-2 text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
-          29th November 2026,
+        <h2 className="eb-garamond text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
+          26th January 2027,
           <br />
-          Sunday, 07:00 PM onwards.
+          Haldi : 3:00 PM <br />
+          Matru pujan : 8:00 PM
         </h2>
-        <div className="flex flex-col items-center">
-          <img
-            src="/assets/element6.png"
+        <div className="flex flex-col justify-center items-center my-2">
+          <Image
+            src="/assets/border2.png"
             alt="Decorative element"
-            className="w-25 md:w-50 h-auto object-contain py-2 md:py-4 lg:py-8"
+            width={100}
+            height={100}
+            className="object-cover"
           />
         </div>
-        <h2 className="eb-garamond text-[#AF630E] text-sm md:text-xl lg:text-3xl text-center px-10">
-          Your gracious presence will make this sacred occasion even more
-          memorable.
+
+        <h2 className="eb-garamond text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
+          27th January 2027, <br />
+          Wednesday, Ceremony at 9:00 AM onwards.
         </h2>
+        <div className="flex flex-col justify-center items-center my-2">
+          <Image
+            src="/assets/border2.png"
+            alt="Decorative element"
+            width={100}
+            height={100}
+            className="object-cover"
+          />
+        </div>
+
+        <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
+          Lunch
+        </h2>
+
+        <h2 className="eb-garamond  text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
+          2:00 PM
+        </h2>
+        <div className="flex flex-col justify-center items-center my-2">
+          <Image
+            src="/assets/border2.png"
+            alt="Decorative element"
+            width={100}
+            height={100}
+            className="object-cover"
+          />
+        </div>
+
+        <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
+          Followed by Dinner
+        </h2>
+
+        <h2 className="eb-garamond text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
+          7:00 PM
+        </h2>
+
         <img
           src="/assets/dhoti_bottom.webp"
           alt="Decorative element"
@@ -187,13 +224,10 @@ export default function Home() {
 
       <div className="w-full relative">
         <picture className="block w-full">
-          <source
-            media="(min-width: 768px)"
-            srcSet="/assets/dhoti_desktop.webp"
-          />
+          <source media="(min-width: 768px)" srcSet="/assets/darsh.webp" />
 
           <img
-            src="/assets/dhoti_mobile.webp"
+            src="/assets/darsh_mobile.webp"
             alt=""
             className="block w-full h-auto"
           />
@@ -202,7 +236,7 @@ export default function Home() {
           <img
             src="/assets/logon.png"
             alt=""
-            className="absolute left-1/2 -translate-x-1/2 md:top-50 lg:top-110 top-30 md:w-60 w-40 z-10 -ml-4 md:-ml-10"
+            className="absolute left-1/2 -translate-x-1/2 md:top-50 lg:top-110 top-30 md:w-25 w-20 z-10"
           />
         </div>
       </div>

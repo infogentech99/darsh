@@ -2,42 +2,45 @@
 import Image from "next/image";
 export default function Reception() {
   return (
-    <div className="bg-[#FFEBDB] md:pt-30 pt-15">
-       <div className="flex flex-col items-center">
-          <img
-            src="/assets/element6.png"
-            alt="Decorative element"
-            className="w-25 md:w-50 h-auto object-contain py-2 md:py-4 lg:py-8"
-          />
-        </div>
-      <h2 className="eb-garamond text-2xl md:text-2xl lg:text-[30px] uppercase text-[#AF630E] text-center">
+    <div className="bg-[#FFEBDB] md:pt-30 pt-15 w-full bg-[url('/assets/countdown_bg.webp')] bg-cover bg-center">
+        <h2 className="eb-garamond text-2xl md:text-2xl lg:text-[30px] text-[#AF630E] text-center">
+        With Regards,
+      </h2>
+
+      <h2 className="eb-garamond mt-2 text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
+        Mrs. Shobha Tiwari & Family <br/>
+Mrs. Utpala Mukherjee & Family
+      </h2>
+
+      <h2 className="eb-garamond text-xl md:text-2xl lg:text-[20px] uppercase text-[#AF630E] text-center mt-4">
         VENUE
       </h2>
 
       <h2 className="eb-garamond mt-2 text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
-        Khaja Mansion Convention/Function Hall, <br /> Banjara Hills, Hyderabad.
+        Hotel Rosewood <br/>W-2 Block, Barra Bypass Road, <br/>Saket Nagar, Kanpur, Uttar Pradesh
       </h2>
 
-      <div className="flex flex-col items-center justify-center">
+      <div className="flex flex-col items-center justify-center mt-2">
         <a
           href="https://maps.app.goo.gl/r1qkFFHaxjTTPRWg8"
           target="_blank"
           rel="noopener noreferrer"
           className="underline underline-offset-2 text-[#AF630E] eb-garamond text-sm md:text-lg"
         >
-          View Location
+          See the route
         </a>
       </div>
-      <div className="flex flex-col items-center">
-          <img
-            src="/assets/element6.png"
-            alt="Decorative element"
-            className="w-25 md:w-50 h-auto object-contain py-2 md:py-4 lg:py-8"
-          />
-        </div>
+       <div className="flex flex-col justify-center items-center my-2">
+                   <Image
+                     src="/assets/border2.png"
+                     alt="Decorative element"
+                     width={100}
+                     height={100}
+                     className="object-cover"
+                   />
+                 </div>
       <h2 className="eb-garamond text-[#AF630E] text-sm md:text-xl lg:text-3xl text-center px-3">
-        We would be delighted to have you join us as we celebrate this special milestone. Your gracious presence would make the occasion even more memorable and meaningful.
-      </h2>
+       We warmly invite you to be a part of this auspicious Yagnopavit Sanskar ceremonyand grace the sacred occasion with your presence, love, and blessings.    </h2>
 
       <div className="flex flex-col items-center justify-center md:mt-10 lg:mt-15 mt-20">
         <a
@@ -74,7 +77,7 @@ export default function Reception() {
 
       <div className="flex justify-center items-center">
         <img
-          src="/assets/venue.webp"
+          src="/assets/hotel_bottom.webp"
           alt="icon"
           className="md:mt-20 mt-10 object-contain"
         />
