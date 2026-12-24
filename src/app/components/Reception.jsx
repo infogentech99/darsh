@@ -22,7 +22,7 @@ Mrs. Utpala Mukherjee & Family
 
       <div className="flex flex-col items-center justify-center mt-2">
         <a
-          href="https://maps.app.goo.gl/r1qkFFHaxjTTPRWg8"
+          href="https://maps.app.goo.gl/LrSZDhBgyNKA7vex6"
           target="_blank"
           rel="noopener noreferrer"
           className="underline underline-offset-2 text-[#AF630E] eb-garamond text-sm md:text-lg"
