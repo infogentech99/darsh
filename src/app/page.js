@@ -6,28 +6,16 @@ import IntroVideo from "./components/IntroVideo";
 import CoupleMessage from "./components/CoupleMessage";
 
 export default function Home() {
- const audioRef = useRef(null);
+  const audioRef = useRef(null);
+
   const [started, setStarted] = useState(false);
   const [playing, setPlaying] = useState(false);
-
-  const [showScroll, setShowScroll] = useState(true);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setShowScroll(window.scrollY < 20);
-    };
-    window.addEventListener("scroll", handleScroll, { passive: true });
-
-    handleScroll();
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, []);
+  const [introFinished, setIntroFinished] = useState(false);
 
   const startMusic = async () => {
     const audio = audioRef.current;
     if (!audio || started) return;
+
     try {
       audio.volume = 0.3;
       await audio.play();
@@ -38,15 +26,37 @@ export default function Home() {
     }
   };
 
+  // Intro complete hone par main song play
+  const handleIntroComplete = async () => {
+    setIntroFinished(true);
+
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    audio.src = "/assets/darsh.mp3";
+    audio.load();
+
+    try {
+      audio.volume = 0.3;
+      await audio.play();
+      setPlaying(true);
+    } catch (err) {
+      console.log("Audio play failed:", err);
+      setPlaying(false);
+    }
+  };
+
   const toggleMusic = async () => {
     const audio = audioRef.current;
     if (!audio) return;
+
     if (playing) {
       audio.pause();
       setPlaying(false);
     } else {
       try {
         await audio.play();
+        setStarted(true);
         setPlaying(true);
       } catch (err) {
         console.log("Audio play failed:", err);
@@ -65,7 +75,7 @@ export default function Home() {
     };
   }, [started]);
 
-  return ( 
+  return (
     <>
       <button
         onClick={() => {
@@ -75,16 +85,16 @@ export default function Home() {
       >
         {playing ? "⏸" : "▶"}
       </button>
-    
+
       <audio
         ref={audioRef}
-        src="/assets/darsh.mp3"
+        src="/assets/intro.mp3"
         loop
         preload="auto"
         playsInline
       />
 
-  <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center">
+      <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center">
         <button
           type="button"
           onClick={() => {
@@ -117,7 +127,7 @@ export default function Home() {
           </span>
         </button>
       </div>
- <IntroVideo />
+      <IntroVideo onFinish={handleIntroComplete} />
 
       <div className="relative w-full overflow-hidden lg:bg-[url('/assets/hero-image.webp')] bg-[url('/assets/hero-image_mobile.webp')] bg-cover bg-top bg-no-repeat">
         <div className="relative z-10 flex w-full flex-col items-center px-4 pb-14 text-center lg:pt-100 3xl:pt-120 md:pt-50 md:pb-20">
