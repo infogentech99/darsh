@@ -91,6 +91,7 @@ export default function CoupleMessage() {
           {revealed && (
             <div className="countdown-fade-in">
               <MarriageCountdown />
+              
             </div>
           )}
         </div>

@@ -225,6 +225,17 @@ export default function Home() {
           Haldi : 3:00 PM <br />
           Matru pujan : 8:00 PM
         </h2>
+
+        <div className="flex flex-col items-center justify-center">
+  <a
+    href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Yagnopavit+Sanskar&dates=20270126/20270126&details=Yagnopavit+Sanskar"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="underline underline-offset-2 text-[#AF630E] eb-garamond text-[13px] md:text-lg"
+  >
+    Add to Calendar
+  </a>
+</div>
         <div className="flex flex-col justify-center items-center my-2">
           <Image
             src="/assets/border2.png"
@@ -239,6 +250,17 @@ export default function Home() {
           27th January 2027, <br />
           Wednesday, Ceremony at 9:00 AM onwards.
         </h2>
+
+        <div className="flex flex-col items-center justify-center">
+  <a
+    href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Yagnopavit+Sanskar&dates=20270127/20270128&details=Yagnopavit+Sanskar"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="underline underline-offset-2 text-[#AF630E] eb-garamond text-[13px] md:text-lg"
+  >
+    Add to Calendar
+  </a>
+</div>
         <div className="flex flex-col justify-center items-center my-2">
           <Image
             src="/assets/border2.png"
