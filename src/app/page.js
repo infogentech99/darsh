@@ -127,7 +127,7 @@ export default function Home() {
           </span>
         </button>
       </div>
-      {/* <IntroVideo onFinish={handleIntroComplete} /> */}
+      <IntroVideo onFinish={handleIntroComplete} />
 
       <div className="relative w-full overflow-hidden lg:bg-[url('/assets/hero-image.webp')] bg-[url('/assets/hero-image_mobile.webp')] bg-cover bg-top bg-no-repeat">
         <div className="relative z-10 flex w-full flex-col items-center px-4 pb-14 text-center lg:pt-100 3xl:pt-120 md:pt-50 md:pb-20">
