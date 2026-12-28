@@ -11,13 +11,17 @@ export default function CoupleMessage() {
   const [revealed, setRevealed] = useState(false);
 
   const carouselImages = [
-    "/assets/image_d.jpg",
     "/assets/image_d2_n.jpg",
-    "/assets/image_d2.jpg",
-    "/assets/image_d3.jpg",
-    "/assets/image_d4.jpg",
     "/assets/image_d5.jpg",
-    "/assets/image_d6.jpg",
+    "/assets/image_d3.jpg",
+    
+ "/assets/image_d6.jpg",
+ "/assets/image_d2.jpg",
+    "/assets/image_d4.jpg",
+
+   "/assets/image_d8.jpg",
+    "/assets/image_d7.webp",
+     
   ];
 
   return (
@@ -92,7 +96,6 @@ export default function CoupleMessage() {
           {revealed && (
             <div className="countdown-fade-in">
               <MarriageCountdown />
-              
             </div>
           )}
         </div>

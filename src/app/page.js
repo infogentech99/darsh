@@ -175,9 +175,11 @@ export default function Home() {
               />
             </div>
             <p className="eb-garamond mt-3 text-sm leading-relaxed text-[#8B4A00] md:text-xl lg:text-3xl">
-              Grandson of Mrs. Shobha Tiwari & Mrs.Utpala Mukherjee
+              Grandson of Smt. Shobha Tiwari & Late Shri Devendra Kumar Tiwari{" "}
               <br />
-              (Son of Mr. Mamia & Mrs. Shubham Tiwari)
+              Grandson of Smt. Utpala Mukherjee & Late Shri Goutam Mukherjee
+              <br />
+              (Son of Mrs. Mamia & Mr. Shubham Tiwari)
             </p>
 
             <div className="flex flex-col justify-center items-center mt-3">
@@ -227,15 +229,15 @@ export default function Home() {
         </h2>
 
         <div className="flex flex-col items-center justify-center">
-  <a
-    href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Yagnopavit+Sanskar&dates=20270126/20270126&details=Yagnopavit+Sanskar"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="underline underline-offset-2 text-[#AF630E] eb-garamond text-[13px] md:text-lg"
-  >
-    Add to Calendar
-  </a>
-</div>
+          <a
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Yagnopavit+Sanskar&dates=20270126/20270126&details=Yagnopavit+Sanskar"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 text-[#AF630E] eb-garamond text-[13px] md:text-lg"
+          >
+            Add to Calendar
+          </a>
+        </div>
         <div className="flex flex-col justify-center items-center my-2">
           <Image
             src="/assets/border2.png"
@@ -248,20 +250,24 @@ export default function Home() {
 
         <h2 className="eb-garamond text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
           27th January 2027, <br />
-          Wednesday, Ceremony at 9:00 AM onwards.
+          Yagnopavit Sanskar: 9 AM
+          <br />
+          Lunch: 2 PM <br />
+          Bhajan Sandhya: 7 PM <br />
+          (Followed by Dinner)
         </h2>
 
         <div className="flex flex-col items-center justify-center">
-  <a
-    href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Yagnopavit+Sanskar&dates=20270127/20270128&details=Yagnopavit+Sanskar"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="underline underline-offset-2 text-[#AF630E] eb-garamond text-[13px] md:text-lg"
-  >
-    Add to Calendar
-  </a>
-</div>
-        <div className="flex flex-col justify-center items-center my-2">
+          <a
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Yagnopavit+Sanskar&dates=20270127/20270128&details=Yagnopavit+Sanskar"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 text-[#AF630E] eb-garamond text-[13px] md:text-lg"
+          >
+            Add to Calendar
+          </a>
+        </div>
+        {/* <div className="flex flex-col justify-center items-center my-2">
           <Image
             src="/assets/border2.png"
             alt="Decorative element"
@@ -269,7 +275,7 @@ export default function Home() {
             height={100}
             className="object-cover"
           />
-        </div>
+        </div> */}
 
         {/* <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
           Lunch
@@ -288,13 +294,13 @@ export default function Home() {
           />
         </div> */}
 
-        <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
+        {/* <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
           Followed by Dinner
         </h2>
 
         <h2 className="eb-garamond text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
           7:00 PM
-        </h2>
+        </h2> */}
 
         <img
           src="/assets/dhoti_bottom.webp"
