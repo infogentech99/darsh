@@ -88,7 +88,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
           pointerEvents: "none",
         }}
       >
-        <source src="/assets/hero_video.mp4" type="video/mp4" />
+        <source src="/assets/hero_video.webm" type="video/mp4" />
       </video>
     </div>
   );
