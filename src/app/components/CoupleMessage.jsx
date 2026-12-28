@@ -12,6 +12,7 @@ export default function CoupleMessage() {
 
   const carouselImages = [
     "/assets/image_d.jpg",
+    "/assets/image_d2_n.jpg",
     "/assets/image_d2.jpg",
     "/assets/image_d3.jpg",
     "/assets/image_d4.jpg",
