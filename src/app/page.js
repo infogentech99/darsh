@@ -271,14 +271,14 @@ export default function Home() {
           />
         </div>
 
-        <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
+        {/* <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
           Lunch
         </h2>
 
         <h2 className="eb-garamond  text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
           2:00 PM
-        </h2>
-        <div className="flex flex-col justify-center items-center my-2">
+        </h2> */}
+        {/* <div className="flex flex-col justify-center items-center my-2">
           <Image
             src="/assets/border2.png"
             alt="Decorative element"
@@ -286,7 +286,7 @@ export default function Home() {
             height={100}
             className="object-cover"
           />
-        </div>
+        </div> */}
 
         <h2 className="eb-garamond text-[15px] md:text-2xl lg:text-[30px] text-[#AF630E] text-center font-bold">
           Followed by Dinner

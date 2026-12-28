@@ -3,14 +3,14 @@ import Image from "next/image";
 export default function Reception() {
   return (
     <div className="bg-[#FFEBDB] md:pt-30 pt-15 w-full bg-[url('/assets/countdown_bg.webp')] bg-cover bg-center">
-        <h2 className="eb-garamond text-2xl md:text-2xl lg:text-[30px] text-[#AF630E] text-center">
+        {/* <h2 className="eb-garamond text-2xl md:text-2xl lg:text-[30px] text-[#AF630E] text-center">
         With Regards,
       </h2>
 
       <h2 className="eb-garamond mt-2 text-[13px] md:text-xl lg:text-[20px] text-[#AF630E] text-center">
         Mrs. Shobha Tiwari & Family <br/>
 Mrs. Utpala Mukherjee & Family
-      </h2>
+      </h2> */}
 
       <h2 className="eb-garamond text-xl md:text-2xl lg:text-[20px] uppercase text-[#AF630E] text-center mt-4">
         VENUE
